@@ -36,7 +36,7 @@ export default function FeaturedProject({ content }, index) {
 			whileHover="hover"
 			animate={controls} >
 			
-			<div className={css.details}>
+			<div className={css.details} onClick={() => window.open(url, "_blank")} style={{ cursor: 'pointer' }}>
 				<div className={css.projectHeader}>
 					<div className={css.header}>
 						<h3 className="highlight">{project}</h3><span className={css.privateOr}><i className="devicon-github-plain"></i>{repo}</span>	
@@ -48,7 +48,7 @@ export default function FeaturedProject({ content }, index) {
 						<Badges list={stack} block="stack" fullContainer={false} color={false} />
 					</div>
 					<m.div variants={''} className={css.viewProject}>
-						<Icon icon={[ 'fad', 'arrow-right-to-bracket' ]} />
+						<Icon icon={[ 'fad', 'arrow-right-to-bracket' ]} onClick={() => window.open("https://www.linkedin.com/in/muhammad-rivaldi-irawan-5b0185186/", "_blank")}/>
 					</m.div>
 				</div>
 			</div>
