@@ -1,0 +1,60 @@
+{
+	"acknowledgments": [
+		{
+			"person": "Rizal - DHealth",
+			"link": "",
+			"note": "For being a great teammate and sharing knowledge along the way."
+		},
+		{
+			"person": "People at DHealth",
+			"link": "",
+			"note": "Thanks for the support, teamwork, and making complex projects enjoyable."
+		},
+		{
+			"person": "Rizal - GoApotik",
+			"link": "",
+			"note": "Thanks for the collaboration and all the backend insights."
+		},
+		{
+			"person": "Tech Team at GoApotik",
+			"link": "",
+			"note": "Appreciate all the shared wisdom and teamwork in building scalable systems."
+		},
+		{
+			"person": "Kevin - Mentor & Collaborator",
+			"link": "",
+			"note": "Thanks for all the advice, code reviews, and keeping me sane on tough projects."
+		},
+		{
+			"person": "Coffee",
+			"link": "",
+			"note": "The real MVP behind many late-night coding sessions."
+		},
+		{
+			"person": "Vercel - Platform",
+			"link": "https://vercel.com/docs",
+			"note": "Making deployment of Next.js projects almost too easy. Love it!"
+		}
+	],
+	"links": [
+		{
+			"person": "YWFT Creative Marketplace",
+			"link": "https://www.youworkforthem.com/?aff=1115",
+			"note": "Best in class creative assets."
+		}
+	],
+	"social": [
+		{
+			"url": "https://www.linkedin.com/in/muhammad-rivaldi-irawan-5b0185186/",
+			"icon": "linkedin"
+		},
+		{
+			"url": "https://github.com/rivaldi-fsociety",
+			"icon": "github"
+		},
+		{
+			"url": "https://www.instagram.com/rivaldi.irawan/",
+			"icon": "instagram"
+		}
+	]
+}
